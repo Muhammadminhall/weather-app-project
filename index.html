@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="src/style.css" />
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite App</title>
+  </head>
+  <body class="m-0 p-0 min-h-screen">
+    <video
+      autoplay
+      muted
+      loop
+      playsinline
+      class="absolute w-full h-full object-cover -z-10"
+    >
+      <source src="images/1893623-uhd_3840_2160_25fps.mp4" type="video/mp4" />
+    </video>
+
+    <div class="flex justify-center items-center min-h-screen">
+      <div class="bg-white/30 w-100 rounded shadow-lg p-4">
+        <div class="relative w-64">
+          <!-- SVG Icon -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="absolute left-3 top-1/2 -translate-y-1/2"
+            width="20"
+            height="20"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M 9 2 C 5.1458514 2 2 5.1458514 2 9 C 2 12.854149 5.1458514 16 9 16 C 10.747998 16 12.345009 15.348024 13.574219 14.28125 L 14 14.707031 L 14 16 L 20 22 L 22 20 L 16 14 L 14.707031 14 L 14.28125 13.574219 C 15.348024 12.345009 16 10.747998 16 9 C 16 5.1458514 12.854149 2 9 2 z M 9 4 C 11.773268 4 14 6.2267316 14 9 C 14 11.773268 11.773268 14 9 14 C 6.2267316 14 4 11.773268 4 9 C 4 6.2267316 6.2267316 4 9 4 z"
+            ></path>
+          </svg>
+          <!-- Input Field -->
+          <input
+            type="text"
+            placeholder="Search for city..."
+            class="search pl-10 pr-4 w-50 border border-black rounded-lg focus:outline-none"
+          />
+        </div>
+        <div class="flex flex-col items-center space-y-2 mt-4">
+          <h1 class="city font-bold text-lg"></h1>
+          <h1 class="date text-sm"></h1>
+          <div
+            class="weather flex items-center justify-center w-20 h-20 bg-black/80 rounded-2xl text-white font-bold"
+          ></div>
+          <h1 class="icon text-4xl"></h1>
+          <h1 class="temprature text-2xl font-bold"></h1>
+          <div class="flex gap-4">
+            <h1 class="minTemp"></h1>
+            <h1 class="max-temp"></h1>
+          </div>
+        </div>
+
+        <div class="mt-5 grid grid-cols-2 gap-y-2">
+          <!-- Card -->
+          <div
+            class="flex items-center gap-3 w-40 rounded-lg px-3 py-3 bg-white shadow"
+          >
+            <img
+              src="images/icons8-temperature-24.png"
+              alt="temperature"
+              class="w-6 h-6"
+            />
+            <div>
+              <h1 class="text-sm font-medium text-gray-600">Feel like</h1>
+              <h1 class="tempBox text-lg font-bold text-gray-800"></h1>
+            </div>
+          </div>
+
+          <div
+            class="flex items-center gap-3 w-40 rounded-lg px-3 py-3 bg-white shadow"
+          >
+            <img
+              src="images/icons8-water-24.png"
+              alt="temperature"
+              class="w-6 h-6"
+            />
+            <div>
+              <h1 class="text-sm font-medium text-gray-600">Humidity</h1>
+              <h1 class="humidity text-lg font-bold text-gray-800"></h1>
+            </div>
+          </div>
+
+          <div
+            class="flex items-center gap-3 w-40 rounded-lg px-3 py-3 bg-white shadow"
+          >
+            <img
+              src="images/icons8-wind-24.png"
+              alt="temperature"
+              class="w-6 h-6"
+            />
+            <div>
+              <h1 class="text-sm font-medium text-gray-600">Wind</h1>
+              <h1 class="wind text-lg font-bold text-gray-800"></h1>
+            </div>
+          </div>
+
+          <div
+            class="flex items-center gap-3 w-40 rounded-lg px-3 py-3 bg-white shadow"
+          >
+            <img
+              src="images/icons8-temperature-24.png"
+              alt="temperature"
+              class="w-6 h-6"
+            />
+            <div>
+              <h1 class="text-sm font-medium text-gray-600">Presure</h1>
+              <h1 class="pressure text-lg font-bold text-gray-800"></h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- <script src="src/main.js"></script> -->
+    <script src="src/my.js"></script>
+  </body>
+</html>
